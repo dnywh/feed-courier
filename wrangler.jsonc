@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "feed-courier",
+  "main": "src/index.js",
+  "compatibility_date": "2026-07-18",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "FEEDS",
+      "id": "f2ddd6eb64cf42a99e536672ed8fd435"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 12 * * *"]
+  }
+}
