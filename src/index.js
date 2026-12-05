@@ -1,10 +1,17 @@
 import { renderRss } from "./rss.js";
 import { fetchDurrell } from "./sources/durrell.js";
+import { fetchMerriBekConversations } from "./sources/merriBekConversations.js";
+import { fetchMerriBekNews } from "./sources/merriBekNews.js";
 import { fetchMill } from "./sources/mill.js";
 
 const SOURCES = {
   mill: { path: "/mill.xml", fetch: fetchMill },
   durrell: { path: "/durrell-current.xml", fetch: fetchDurrell },
+  merriNews: { path: "/merri-bek-news.xml", fetch: fetchMerriBekNews },
+  merriConversations: {
+    path: "/merri-bek-conversations.xml",
+    fetch: fetchMerriBekConversations,
+  },
 };
 
 async function updateSource(env, name) {

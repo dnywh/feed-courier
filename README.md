@@ -4,8 +4,10 @@ A small Cloudflare Worker that turns websites into RSS feeds for any compatible 
 
 - Mill's latest ten published articles
 - Newly dated sections on Durrell Bishop's Current page
+- Merri-bek City Council news and public notices
+- Open and in-progress projects on Conversations Merri-bek
 
-The Worker refreshes both sources every day at 12:00 UTC. Cloudflare KV stores the most recent successful result, so a temporary source failure does not empty a feed.
+The Worker refreshes all sources every day at 12:00 UTC. Cloudflare KV stores the most recent successful result, so a temporary source failure does not empty a feed.
 
 Instagram is intentionally omitted. It can be added later as an isolated source without changing the reliable feeds.
 
@@ -16,6 +18,8 @@ Subscribe to these in your RSS reader:
 ```text
 https://feed-courier.dw-552.workers.dev/mill.xml
 https://feed-courier.dw-552.workers.dev/durrell-current.xml
+https://feed-courier.dw-552.workers.dev/merri-bek-news.xml
+https://feed-courier.dw-552.workers.dev/merri-bek-conversations.xml
 ```
 
 The service status is available at <https://feed-courier.dw-552.workers.dev/health.json>.
