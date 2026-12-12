@@ -1,13 +1,13 @@
 # Feed Courier
 
-A small Cloudflare Worker that turns websites into RSS feeds for any compatible reader:
+A small Cloudflare Worker that bridges websites without usable RSS into feeds any compatible reader can subscribe to:
 
 - Mill's latest ten published articles
 - Newly dated sections on Durrell Bishop's Current page
 - Merri-bek City Council news and public notices
 - Open and in-progress projects on Conversations Merri-bek
 
-The Worker refreshes all sources every day at 12:00 UTC. Cloudflare KV stores the most recent successful result, so a temporary source failure does not empty a feed.
+Each source adapter is a bridge: scrape or call a public page, normalise items, and emit RSS. The Worker refreshes all sources every day at 12:00 UTC. Cloudflare KV stores the most recent successful result, so a temporary source failure does not empty a feed.
 
 Instagram is intentionally omitted. It can be added later as an isolated source without changing the reliable feeds.
 
