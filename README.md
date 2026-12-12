@@ -11,8 +11,6 @@ Each source adapter is a bridge: scrape or call a public page, normalise items, 
 
 Instagram is intentionally omitted. It can be added later as an isolated source without changing the reliable feeds.
 
-If a site already exposes RSS (for example NationBuilder blogs at `/page-slug.rss`), subscribe there directly — Feed Courier is for the gaps.
-
 ## Deployed feed addresses
 
 Subscribe to these in your RSS reader:
